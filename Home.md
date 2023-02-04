@@ -23,6 +23,7 @@ Note that these are just general steps and may vary depending on the specifics o
 - https://hackaday.com/tag/tty/, https://www.youtube.com/watch?v=OYJti8dJMV4
 - https://en.wikipedia.org/wiki/MegaHAL
 - https://en.wikipedia.org/wiki/Hidden_Markov_model
-- 
+- https://www.tensorflow.org/lite/microcontrollers#:~:text=TensorFlow%20Lite%20for%20Microcontrollers%20is,can%20run%20many%20basic%20models.
+
 
 
