@@ -152,6 +152,42 @@ steps
 
 Note that these are just general steps and may vary depending on the specifics of your TensorFlow Lite project. You'll need to refer to the TensorFlow Lite for Microcontrollers documentation and the Arduino IDE documentation for more detailed information on how to use TensorFlow Lite on the ATtiny85.
 
+## TensorFlow Lite can target 8-bit microcontrollers such as the 8051. 
+TensorFlow Lite for Microcontrollers is designed to run on low-power, resource-constrained devices, including 8-bit microcontrollers.
+
+However, using TensorFlow Lite on an 8-bit microcontroller like the 8051 may require additional setup and configuration, as these devices have limited processing power and memory compared to more powerful microcontrollers. Additionally, you'll need to write your TensorFlow Lite code in C++ and use an appropriate development environment, such as the Keil μVision Integrated Development Environment (IDE), to program and debug your 8051-based projects.
+
+Keep in mind that the 8051's limited processing power and memory may make it challenging to run more complex AI models on the device. However, for simple AI tasks and machine learning models, it may be possible to use TensorFlow Lite on the 8051 to perform on-device AI processing.
+
+## TinyML 
+is a subfield of machine learning that focuses on applying machine learning models to embedded systems with low power consumption (less than 1 mW). These systems, often IoT devices, run machine learning algorithms for specific tasks like object recognition or data analysis. TinyML models are typically a few kilobytes in size and run on microcontrollers, DSPs, or other low-power processors. They are designed to run on the edge of the network, eliminating the need for data communication with the cloud or server. The focus of TinyML is to implement machine learning with limited resources, such as limited RAM and flash memory, while still deriving insights from the running model.
+
+TinyML is a type of machine learning that allows small, low-power devices like IoT devices to process and analyze data. This is done by training a machine learning model on a cloud platform and then transferring the fully trained model to the device. The model then uses the data from the device's sensors to make inferences and perform specific tasks. The goal of TinyML is to bring the power of machine learning to small, low-power devices while ensuring that the model is robust and can operate effectively on the device's limited resources.
+
+## 8051 microcontroller 
+is a classic and widely used microcontroller that was first introduced by Intel in 1980. It has the following key features:
+- Architecture: The 8051 has a Harvard architecture with separate program and data memory spaces.
+- Cost: The 8051 is a low-cost microcontroller, making it a popular choice for budget-sensitive applications.
+- CPU: The 8051 has an 8-bit CPU with a maximum clock speed of 12 MHz.
+- I/O: The 8051 has a variety of I/O interfaces, including up to 32 I/O lines, serial communication interfaces (UART), and timer/counter modules.
+- Instruction set: The 8051 has a rich instruction set with a wide range of instructions for arithmetic, logical, and data transfer operations.
+- Interrupts: The 8051 has five interrupt sources, which allow it to respond to external events and perform tasks with high priority.
+- Memory: The 8051 has on-chip program and data memory, including up to 64 KB of flash program memory and up to 128 bytes of on-chip RAM.
+- Power consumption: The 8051 has a low power consumption, making it well suited for battery-powered systems.
+- Wide availability: The 8051 is widely available and well supported by many manufacturers, which provides a large choice of products and software tools.
+
+##  compare 8051 with attiny85
+- The 8051 and ATtiny85 are both microcontrollers with different architectures, capabilities, and target applications. Here is a comparison between the two:
+- Architecture: The 8051 has a Harvard architecture with separate program and data memory spaces, while the ATtiny85 has a Von Neumann architecture with a shared memory space.
+- CPU: The 8051 has an 8-bit CPU with a maximum clock speed of 12 MHz, while the ATtiny85 has an 8-bit AVR CPU with a maximum clock speed of 20 MHz.
+- Memory: The 8051 has on-chip program and data memory, including up to 64 KB of flash program memory and up to 128 bytes of on-chip RAM, while the ATtiny85 has up to 8 KB of flash program memory and 512 bytes of SRAM.
+- I/O: The 8051 has up to 32 I/O lines, while the ATtiny85 has 6 I/O lines. Both have serial communication interfaces (UART) and timer/counter modules, but the ATtiny85 has more advanced features like SPI, I2C, and ADC.
+- Interrupts: The 8051 has five interrupt sources, while the ATtiny85 has two interrupt sources.
+- Instruction set: The 8051 has a rich instruction set, while the ATtiny85 has a more limited instruction set, but it is more efficient for the target applications.
+- Power consumption: Both the 8051 and the ATtiny85 have low power consumption, making them well suited for battery-powered systems.
+- Cost: The ATtiny85 is a low-cost microcontroller, making it a popular choice for budget-sensitive applications.
+ In summary, the 8051 is a classic and widely used microcontroller with a rich instruction set, a variety of I/O interfaces, and a larger memory space. The ATtiny85 is a more modern and efficient microcontroller with advanced features, a smaller memory space, and lower cost. The choice between the two depends on the specific requirements of your project and the trade-off between cost, performance, and functionality.
+
 
 
 ## Ref
@@ -163,6 +199,6 @@ Note that these are just general steps and may vary depending on the specifics o
 - https://en.wikipedia.org/wiki/MegaHAL
 - https://en.wikipedia.org/wiki/Hidden_Markov_model
 - https://www.tensorflow.org/lite/microcontrollers#:~:text=TensorFlow%20Lite%20for%20Microcontrollers%20is,can%20run%20many%20basic%20models.
-
+- https://www.engineersgarage.com/what-is-tinyml/
 
 
