@@ -186,7 +186,8 @@ is a classic and widely used microcontroller that was first introduced by Intel 
 - Instruction set: The 8051 has a rich instruction set, while the ATtiny85 has a more limited instruction set, but it is more efficient for the target applications.
 - Power consumption: Both the 8051 and the ATtiny85 have low power consumption, making them well suited for battery-powered systems.
 - Cost: The ATtiny85 is a low-cost microcontroller, making it a popular choice for budget-sensitive applications.
- In summary, the 8051 is a classic and widely used microcontroller with a rich instruction set, a variety of I/O interfaces, and a larger memory space. The ATtiny85 is a more modern and efficient microcontroller with advanced features, a smaller memory space, and lower cost. The choice between the two depends on the specific requirements of your project and the trade-off between cost, performance, and functionality.
+
+In summary, the 8051 is a classic and widely used microcontroller with a rich instruction set, a variety of I/O interfaces, and a larger memory space. The ATtiny85 is a more modern and efficient microcontroller with advanced features, a smaller memory space, and lower cost. The choice between the two depends on the specific requirements of your project and the trade-off between cost, performance, and functionality.
 
 
 
